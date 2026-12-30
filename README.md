@@ -16,4 +16,4 @@ KAIT is a graph-based AI workspace. This edition runs its Studio conversation ca
 
 ### Usage
 
-You may run this public build locally and use the posters you make, including commercially. You are responsible for material you add. No other rights in KAIT software or branding are granted here. Third-party components retain their own [licenses](NOTICE.txt). This distribution does not include the private development repository or a desktop installer.
+You may run this public build locally and use the posters you make, including commercially. You are responsible for material you add. The included KAIT Studio renderer and contract retain their [Apache 2.0 terms](LICENSE). This distribution adapts the imports for a standalone host. See [notices and component licenses](NOTICE.txt). The private development repository, backend and desktop installer are not distributed here.
