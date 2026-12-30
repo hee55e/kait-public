@@ -1,5 +1,7 @@
 # KAIT Studio · One brief, two formats
 
+**[Get KAIT OS: engine, Studio and Desktop source →](https://github.com/hee55e/kait-community)** · This repository is the browser example, not the full application.
+
 **[Run the interactive reply →](https://hee55e.github.io/kait-public/)** · No installation, account or API key.
 
 Edit the artist, show details and ink. **Run both** downloads a 1440 × 1800 poster. Click **Square ↓** below the controls for the 1440 × 1440 post. Switch off **+ Square** and run again: only the poster is produced. Preview the resulting message without sending it to a server.
