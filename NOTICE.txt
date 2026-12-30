@@ -7,7 +7,7 @@ You may obtain a copy of the License at
 
     http://www.apache.org/licenses/LICENSE-2.0
 
-Modified for KAIT Public: Studio UiSurface imports use standalone locale, media and fallback adapters. Bundled with the UI contract and sample host.
+Modified for KAIT Public: Studio UiSurface imports use standalone locale, media and fallback adapters. Bundled with the UI contract, Studio expandEdges and a standalone local canvas runner.
 
 react
 MIT License

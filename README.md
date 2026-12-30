@@ -1,16 +1,16 @@
-# KAIT · Public edition
+# KAIT Studio · One brief, two formats
 
-**[Edit a poster in a chat reply →](https://hee55e.github.io/kait-public/)** · No account, API key or installation.
+**[Run the interactive reply →](https://hee55e.github.io/kait-public/)** · No installation, account or API key.
 
-Change the artist, choose an ink and move Frequency. Download a 1440 × 1800 PNG, or preview how your choices become the next message. Your edits stay in the tab.
+Edit the artist, show details and ink. **Run both** downloads a 1440 × 1800 poster. Click **Square ↓** below the controls for the 1440 × 1440 post. Switch off **+ Square** and run again: only the poster is produced. Preview the resulting message without sending it to a server.
 
-[![KAIT Studio card — live browser capture](preview.png)](https://hee55e.github.io/kait-public/)
+[![Live KAIT public edition](preview.png)](https://hee55e.github.io/kait-public/)
 
-### What runs here?
+### What actually runs?
 
-KAIT is a graph-based AI workspace. This edition runs its Studio conversation card renderer in a small standalone host. The conversation and poster template are supplied examples. The sandbox, sizing and message bridge run in your browser. The host displays the reply locally instead of calling a model. Studio account, media service and backend are not included.
+The Studio `UiSurface` renderer hosts the example in a sandbox. Studio’s `expandEdges` turns a parallel edge into two output connections or keeps one linear connection. A small browser-only runner uses those connections to lay out the PNGs. The sample conversation and artwork are prewritten. This is not the server graph executor, a model session or a desktop installer.
 
-**한국어** · 제목과 공연 정보, 잉크 색과 주파수를 바꿔 보세요. PNG로 저장하거나 선택한 내용이 다음 메시지로 어떻게 전달되는지 볼 수 있습니다. 미리 만든 예시 대화이며 실제 AI 호출은 없습니다.
+**한국어** · 공연 정보를 바꾸고 **Run both**를 누르면 포스터가 저장됩니다. 아래 **Square ↓**에서 정사각형 이미지를 받으세요. **+ Square**를 끄면 포스터만 만듭니다. 답장 미리보기는 서버에 전송되지 않습니다.
 
 [Studio walkthrough (archive)](https://github.com/hee55e/kait-proof) · [Grok request library](https://github.com/hee55e/grok-contract) · [Report a problem](https://github.com/hee55e/kait-public/issues)
 
