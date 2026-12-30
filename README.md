@@ -1,6 +1,6 @@
 # KAIT Studio · One brief, two formats
 
-**[Get KAIT OS: engine, Studio and Desktop source →](https://github.com/hee55e/kait-community)** · This repository is the browser example, not the full application.
+**[Get KAIT OS: engine, Studio and Desktop source →](https://github.com/hee55e/kait-agents)** · This repository is the browser example, not the full application.
 
 **[Run the interactive reply →](https://hee55e.github.io/kait-public/)** · No installation, account or API key.
 
